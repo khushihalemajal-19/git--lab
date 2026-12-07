@@ -1,3 +1,6 @@
 Hello Git
-This is my local change.
+This is my local change
 this is my remote change
+
+This is my local change.
+
